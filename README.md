@@ -38,7 +38,7 @@ The models were evaluated on a 20% held-out test set using Stratified Splitting.
 | **XGBoost** | 95.6% | 94.7% | 98.6% | 96.6% | 0.990 |
 
 ## Live Execution Recording
-A live walkthrough of the notebook execution can be found in the repository (see `visualizations_review.md` or the `walkthrough` artifact).
+![Live Execution](assets/execution_recording.webp)
 
 ## How to Run
 1. Install dependencies: `pip install -r requirements.txt`
